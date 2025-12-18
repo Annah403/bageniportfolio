@@ -1,0 +1,170 @@
+/* style.css */
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Colors */
+.text-primary { color: #007bff !important; }
+.bg-primary { background-color: #007bff !important; }
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-2px);
+}
+.btn-outline-primary {
+    transition: all 0.3s ease;
+}
+.btn-outline-primary:hover {
+    transform: translateY(-2px);
+}
+
+/* Logo */
+.logo-initials {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: #007bff;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 50px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+/* Navbar */
+.navbar-section {
+    transition: all 0.3s ease;
+}
+.navbar-section.scrolled {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+}
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #007bff !important;
+}
+.btn-download-cv {
+    padding: 8px 20px;
+    font-weight: 500;
+}
+
+/* Hero */
+.hero-section {
+    background: linear-gradient(135deg, #f8fbff 0%, #e3f2ff 100%);
+    padding-top: 100px;
+}
+.hero-text {
+    max-width: 600px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* About */
+.about-photo {
+    max-width: 350px;
+    border: 8px solid #fff;
+    transition: transform 0.4s ease;
+}
+.about-photo:hover {
+    transform: scale(1.05);
+}
+
+/* Skills */
+.progress {
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.progress-bar {
+    width: 0;
+    transition: width 1.5s ease-in-out;
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+}
+
+/* Cards */
+.card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,123,255,0.15) !important;
+}
+
+/* Form */
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+/* Footer */
+footer {
+    background: #1a1a1a;
+}
+
+/* Footer Social Icons */
+.social-icons a {
+    color: #adb5bd; /* Light gray */
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* Brand colors on hover (order: LinkedIn, GitHub, X) */
+.social-icons a:hover:nth-child(1) { color: #0a66c2; } /* LinkedIn */
+.social-icons a:hover:nth-child(2) { color: #ffffff; } /* GitHub */
+.social-icons a:hover:nth-child(3) { color: #1da1f2; } /* X */
+
+/* Scroll Reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    .about-photo {
+        max-width: 280px;
+    }
+    .social-icons a {
+        margin: 0 10px;
+    }
+}

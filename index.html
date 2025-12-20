@@ -29,16 +29,19 @@
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                <ul class="navbar-nav">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
                     <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
-            </div>
-            <div class="d-none d-lg-block">
-                <a href="pdf/ANN BAGENI.docx" download class="btn btn-primary btn-download-cv">Download CV</a>
+                <!-- Download CV placed inside the collapsible menu -->
+                <div class="d-flex">
+                    <a href="pdf/ANN BAGENI.docx" download class="btn btn-primary btn-download-cv">
+                        Download CV
+                    </a>
+                </div>
             </div>
         </nav>
     </header>
@@ -207,7 +210,7 @@
         </div>
     </section>
 
-    <!-- Footer  -->
+    <!-- Footer with Social Icons -->
     <footer class="bg-dark text-white py-5">
         <div class="container">
             <div class="row align-items-center">
@@ -223,16 +226,12 @@
                         <a href="https://x.com/annbageni" target="_blank" class="mx-3" aria-label="X (Twitter)">
                             <i class="fa-brands fa-x-twitter fa-2x"></i>
                         </a>
-                        <!-- Add more icons here if needed -->
                     </div>
                 </div>
                 <!-- Copyright -->
-                <div class="col-md-6 d-flex justify-content-center">
-    <p class="mb-0 text-center">
-        &copy; <span id="currentYear"></span> Ann Bageni. All rights reserved.
-    </p>
-</div>
-
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">&copy; <span id="currentYear"></span> Ann Bageni. All rights reserved.</p>
+                </div>
             </div>
         </div>
     </footer>

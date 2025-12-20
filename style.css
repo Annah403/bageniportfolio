@@ -68,6 +68,7 @@ body {
 .btn-download-cv {
     padding: 8px 20px;
     font-weight: 500;
+    white-space: nowrap; /* Prevent text wrap on very small screens */
 }
 
 /* Hero */
